@@ -6,5 +6,3 @@ z = {"name" : "jack", "age" : 6}
 print(x)
 print(z)
 
-
-
